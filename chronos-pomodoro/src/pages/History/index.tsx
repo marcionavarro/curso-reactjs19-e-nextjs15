@@ -51,6 +51,10 @@ export function History() {
     return () => showMessage.dismiss();
   }, []);
 
+  useEffect(() => {
+    document.title = 'Histórico - Chronos Pomodoro';
+  }, []);
+
   function handleSortTasks({ field }: Pick<SortTasksOptions, 'field'>) {
     const newDirection = sortTasksOption.direction === 'desc' ? 'asc' : 'desc';
     setSortTaskOptions({

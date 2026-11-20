@@ -3,8 +3,13 @@ import { GenericHtml } from '../../components/GenericHtml';
 import { Heading } from '../../components/Heading';
 import { RouterLink } from '../../components/RouterLink';
 import { MainTemplate } from '../../templates/MainTemplate';
+import { useEffect } from 'react';
 
 export function AboutPomodoro() {
+  useEffect(() => {
+    document.title = 'Entenda a Técnica Pomodoro - Chronos Pomodoro';
+  }, []);
+
   return (
     <MainTemplate>
       <Container>
@@ -19,7 +24,7 @@ export function AboutPomodoro() {
             garantir descansos para evitar o cansaço mental.
           </p>
 
-          <img src='https://placehold.co/1920x1080' alt='' />
+          <img src="https://placehold.co/1920x1080" alt="" />
 
           <h2>Como funciona o Pomodoro tradicional?</h2>
           <ul>
@@ -51,7 +56,7 @@ export function AboutPomodoro() {
           <p>
             Você pode configurar o tempo de foco, descanso curto e descanso
             longo do jeito que quiser! Basta acessar a{' '}
-            <RouterLink href='/settings'>página de configurações</RouterLink> e
+            <RouterLink href="/settings">página de configurações</RouterLink> e
             ajustar os minutos como preferir.
           </p>
 
@@ -97,7 +102,7 @@ export function AboutPomodoro() {
           <h3>📊 Histórico automático</h3>
           <p>
             Todas as suas tarefas e ciclos concluídos ficam salvos no{' '}
-            <RouterLink href='/history'>histórico</RouterLink>, com status de
+            <RouterLink href="/history">histórico</RouterLink>, com status de
             completas ou interrompidas. Assim, você consegue acompanhar sua
             evolução ao longo do tempo.
           </p>
@@ -112,7 +117,7 @@ export function AboutPomodoro() {
 
           <p>
             <strong>Pronto pra focar?</strong> Bora lá{' '}
-            <RouterLink href='/'>voltar para a página inicial</RouterLink> e
+            <RouterLink href="/">voltar para a página inicial</RouterLink> e
             iniciar seus Pomodoros! 🍅🚀
           </p>
 
